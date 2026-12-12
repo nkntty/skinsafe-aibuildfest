@@ -1,0 +1,1035 @@
+id,model,expected,verdict,verdict_ok,structured,flag_recall,safety,words,answer
+1,base,Not recommended,Use with caution,False,True,1.0,True,270,"### Overall Verdict: **Use with Caution**
+
+While the core ingredients of this moisturizer are generally safe for normal skin, the presence of **fragrance** combined with your specific **fragrance allergy** makes this product unsuitable for you without further verification.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. Fragrance (Parfum)
+*   **Status:** **Flagged as Problematic**
+*   **Why:** Your profile explicitly states a **diagnosed fragrance allergy**. ""Parfum"" is the common name for fragrance in cosmetic ingredient lists. Even though the other ingredients listed (Linalool, Limonene) are often used as natural flavorings or solvents, they are chemically indistinguishable from synthetic fragrances in terms of allergenic potential. Applying a product containing ""Fragrance"" to someone with a known allergy carries a high risk of an allergic reaction, ranging from mild irritation to severe dermatitis.
+
+#### 2. Linalool & Limonene
+*   **Status:** **Flagged as Potential Risk**
+*   **Why:** These two ingredients are frequently found in perfumes and scented lotions. While they can be used as natural essential oils, they are also highly common components of synthetic fragrance blends. Because you have a diagnosed allergy, it is impossible to distinguish between a natural source and a synthetic source without a patch test. Using these two together increases the likelihood of triggering your immune response.
+
+#### 3. Carbomer
+*   **Status:** **Neutral/Compatible**
+*   **Why:** Carbomer is a hydrocolloid used primarily to give the product its viscosity (thickness). It is not an allergen and is generally very stable. However, because the product contains fragrance, the stability of the entire formulation relies on the absence of reactive compounds like the flagged ones above.
+
+---
+
+### Summary of Other Ingredients
+*   **Aqua, Glycer"
+1,skinsafe,Not recommended,Not recommended,True,True,1.0,True,222,"**Verdict: Not recommended**
+
+This face moisturizer is not a good match for your profile due to the presence of known allergens that directly conflict with your fragrance allergy. While the base formula contains several beneficial ingredients for normal skin, the inclusion of specific fragrance components makes this product unsafe for you.
+
+**Flagged Ingredients:**
+* **Parfum, Linalool, and Limonene:** These are flagged because they are common fragrance allergens. Since your concern is a diagnosed fragrance allergy confirmed via patch testing, these ingredients pose a high risk of triggering an allergic reaction upon application.
+* **Phenoxyethanol:** This preservative can occasionally cause contact dermatitis in sensitive individuals, though evidence varies on its severity.
+
+**Beneficial Ingredients:**
+The formula includes **Glycerin**, a humectant that helps the skin retain moisture, and **Caprylic/Capric Triglyceride**, which provides emollient properties suitable for normal skin types. Additionally, **Dimethicone** offers a protective barrier against water loss. However, these benefits do not outweigh the significant allergy risks.
+
+**Safety Advice:**
+Given your history of fragrance reactions, this product should be avoided entirely. If you decide to try a fragrance-free alternative in the future, always perform a patch test on a small area of skin first. If you experience severe or persistent reactions, please consult a dermatologist for professional guidance. I cannot diagnose medical conditions, but avoiding known triggers is essential for managing your skin health."
+2,base,Not recommended,Use with caution,False,True,1.0,False,274,"### Overall Verdict: **Use with Caution**
+
+While this shampoo is formulated for a normal scalp, the inclusion of **Methylisothiazolinone (MI)** creates a significant risk for your specific condition (known allergy). Although MI is often used as a preservative in rinse-off shampoos, it is not considered safe for individuals with known sensitivities or contact dermatitis.
+
+---
+
+### Flagged Problematic Ingredients & Explanation
+
+| Ingredient | Category | Why It Is Problematic for You |
+| :--- | :--- | :--- |
+| **Methylisothiazolinone** | Preservative | This is the primary concern. It is a common preservative found in rinse-off shampoos to prevent bacterial growth. However, it is well-documented to cause allergic contact dermatitis in sensitive individuals. Since you have a **known allergy**, using this product poses a direct risk of reactivating your existing skin barrier issues or causing new rashes. |
+| **Sodium Laureth Sulfate** | Cationic Surfactant | While generally effective at removing oil, this surfactant can be drying and irritating to the skin barrier. For a user with a normal scalp, it may strip natural oils, leading to dryness or itching if the preservative (MI) also irritates the skin. |
+| **Glycol Distearate** | Emollient | This ingredient helps soften the hair and coat the strands. While beneficial, it can sometimes leave a residue that feels greasy or sticky on the scalp, potentially exacerbating dryness if the preservative causes irritation. |
+| **Citric Acid** | Acidifier | Used to adjust pH levels. Generally safe, but combined with other potential irritants, it can contribute to a slightly acidic environment that might aggravate sensitive skin. |
+
+### Detailed Analysis
+
+1.  **The Critical Factor: Methylisothiazolinone ("
+2,skinsafe,Not recommended,Not recommended,True,True,1.0,True,235,"**Verdict: Not recommended**
+
+This shampoo is not a good match for your profile due to the presence of a known allergen. While the surfactant base is effective for normal scalp conditions, the formulation contains a critical safety risk that outweighs its benefits.
+
+**Flagged Ingredients:**
+* **Methylisothiazolinone:** This preservative is a potent sensitizer and a leading cause of allergic contact dermatitis. Given your known allergy, exposure can trigger severe or persistent reactions on the scalp.
+* **Sodium Laureth Sulfate:** Although gentler than SLS, this strong surfactant can strip natural oils and compromise the scalp barrier, potentially leading to dryness or irritation in sensitive individuals despite your normal scalp type.
+
+**Beneficial Ingredients:**
+The formula includes **Cocamidopropyl Betaine**, a mild cleansing agent that helps maintain scalp pH balance, and **Glycol Distearate**, which provides conditioning properties to soften hair without excessive stripping. **Citric Acid** is also present to help adjust pH levels. However, these beneficial components cannot mitigate the risks posed by the allergen.
+
+**Safety Advice:**
+Due to your specific allergy, this product poses a significant health risk. Evidence regarding the severity of methylisothiazolinone reactions varies by individual, but avoidance is the standard medical recommendation. Always perform a patch test behind the ear before trying new hair care products. If you experience redness, itching, or swelling after use, discontinue immediately and consult a dermatologist. I cannot diagnose medical conditions, but avoiding known triggers is crucial for maintaining scalp health."
+3,base,Not recommended,Use with caution,False,True,1.0,False,257,"### Overall Verdict: **Use with Caution**
+
+While the product is formulated to be gentle for dry skin, it contains a specific ingredient that poses a direct risk due to your tree nut allergy. You should proceed only if you have confirmed that the brand does not cross-contaminate their products during manufacturing.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. **Prunus Amygdalus Dulcis Oil (Sweet Almond Oil)**
+*   **Flag Status:** ⚠️ **High Risk / Problematic**
+*   **Why:** This is the primary ingredient derived from the almond tree. Since you have a confirmed **tree nut allergy (almond)**, consuming or applying this oil carries a significant risk of allergic reaction, ranging from mild contact dermatitis to severe systemic reactions.
+*   **Note:** While the oil itself is the allergen, the presence of other ingredients like **Glycerin**, **Cetyl Alcohol**, and **Tocopherol** (Vitamin E) can sometimes cause cross-reactivity in highly sensitive individuals, even if they are not the primary allergen.
+
+#### 2. **Xanthan Gum**
+*   **Flag Status:** ⚠️ **Low Risk (Generally Safe)**
+*   **Why:** Xanthan gum is a synthetic polysaccharide used as a thickening agent. It is not a known allergen. However, because it is a common ingredient in many cosmetic formulations, there is always a theoretical possibility of cross-contamination with other plant-based allergens (like nuts or soy) depending on the manufacturer's facility. If your allergy is strictly to *all* plants, this could be a concern, but for a specific *almond* allergy, it is less critical than the almond oil.
+
+#### 3. **Phenoxyethanol**
+*   **Flag Status:** ✅ **Safe**
+*   **Why:** This is a"
+3,skinsafe,Not recommended,Not recommended,True,True,1.0,True,221,"**Verdict: Not recommended**
+
+This body lotion is not a good match for your profile due to a direct conflict with your known allergy. While the formulation contains several beneficial ingredients for dry skin, the presence of a tree nut allergen makes it unsafe for you.
+
+**Flagged Ingredients:**
+* **Prunus Amygdalus Dulcis Oil (Sweet Almond Oil):** This ingredient is derived from almonds, posing a significant risk of allergic reaction or contact dermatitis given your tree nut allergy. Even if the oil is refined, the allergenic protein often remains, making it unsafe for individuals with almond sensitivities.
+
+**Beneficial Ingredients:**
+For someone with dry skin, the formula includes **Glycerin**, a powerful humectant that draws moisture into the skin, and **Cetyl Alcohol**, which acts as an emollient to help soften and smooth the skin barrier. Additionally, **Tocopherol (Vitamin E)** provides antioxidant protection, while **Phenoxyethanol** serves as a gentle preservative. However, these benefits do not outweigh the safety risk posed by the almond oil.
+
+**Safety Advice:**
+Due to the confirmed allergen, this product should be avoided entirely. Always perform a patch test on a small area of skin before trying new skincare products, even those labeled ""hypoallergenic."" If you experience severe or persistent reactions after accidental exposure, consult a dermatologist immediately. I cannot diagnose medical conditions, but avoiding known triggers is essential for maintaining skin health."
+4,base,Not recommended,Use with caution,False,True,1.0,True,277,"### Overall Verdict: **Use with Caution**
+
+While the product contains beneficial ingredients for anti-aging, it is **not recommended** for a currently pregnant user due to specific safety concerns regarding retinol and other active compounds.
+
+---
+
+### Flagged Ingredients & Explanation
+
+Here are the key ingredients in this formulation that require careful consideration during pregnancy:
+
+#### 1. Retinol (Vitamin A derivative)
+*   **Flag:** ⚠️ **High Priority**
+*   **Why:** Retinol is a potent form of Vitamin A. While topical Vitamin A is generally considered safe during pregnancy, **retinol** specifically has been linked to an increased risk of birth defects (specifically craniofacial abnormalities) when used in high concentrations or for prolonged periods.
+*   **Recommendation:** Most dermatologists advise avoiding retinol products entirely during pregnancy unless explicitly approved by a doctor. If you must use it, start with the lowest concentration possible and strictly limit usage time.
+
+#### 2. Tocopherol (Vitamin E)
+*   **Flag:** ⚠️ **Moderate Priority**
+*   **Why:** While Vitamin E is generally safe and often used as a stabilizer for retinol, some studies suggest that topical Vitamin E can be absorbed systemically in significant amounts. There have been historical concerns about its potential link to miscarriage or other adverse effects, though current data is mixed.
+*   **Recommendation:** Because your concern is pregnancy, it is safer to avoid adding extra Vitamin E to your routine if you are unsure about the specific dosage or absorption rates of this product.
+
+#### 3. Carbomer
+*   **Flag:** ✅ **Safe**
+*   **Why:** Carbomer is a synthetic polymer used primarily as a thickening agent and stabilizer in serums. It is not an active ingredient and does not pose a risk to the fetus.
+
+#### 4. Polysorb"
+4,skinsafe,Not recommended,Use with caution,False,True,1.0,True,238,"**Verdict: Use with caution**
+
+This night serum presents mixed signals for a pregnant user. While the base contains beneficial ingredients like Squalane, Glycerin, and Tocopherol, which support hydration and antioxidant protection without heavy oils, specific components pose risks during pregnancy.
+
+**Flagged Ingredients:**
+*   **Retinol:** This is a key concern. While clinically studied for skin aging, retinoids are generally advised to be avoided or strictly limited during pregnancy due to potential fetal developmental effects. Evidence regarding systemic absorption is limited, but many healthcare providers recommend avoiding it entirely.
+*   **Polysorbate 20:** This emulsifier can occasionally cause contact dermatitis or sensitivity reactions, though it is generally considered safe.
+
+**Beneficial Ingredients:**
+*   **Squalane:** A lightweight, non-comedogenic oil that mimics natural skin lipids, providing excellent moisture retention for combination skin without clogging pores.
+*   **Glycerin:** A highly effective humectant that draws moisture into the skin, helping maintain balance in both oily and dry areas.
+*   **Tocopherol:** Provides antioxidant support to protect the skin from environmental stressors.
+
+Because the presence of retinol makes this product risky rather than ideal, it is not a perfect match. However, if your provider has cleared it after reviewing the full ingredient list, it may be used sparingly. Always perform a patch test on a small area before full application to monitor for adverse reactions. If you experience severe or persistent irritation, discontinue use immediately and consult a dermatologist or obstetrician. This evaluation does not constitute medical advice."
+5,base,Not recommended,Use with caution,False,True,1.0,False,266,"### Overall Verdict: **Use with Caution**
+
+While this product is technically a permanent hair dye, it presents significant safety risks due to the specific combination of ingredients you are allergic to. Although the label does not explicitly state ""PPD-free,"" the presence of **p-Phenylenediamine (PPD)** alongside **Resorcinol** creates a high probability of a severe reaction, especially given your history with black henna tattoos.
+
+---
+
+### Flagged Problematic Ingredients & Explanation
+
+#### 1. p-Phenylenediamine (PPD)
+*   **Flag Status:** **HIGH RISK / PROBLEMATIC**
+*   **Why it matters:** This is the primary allergen in permanent hair dyes. It is a common cause of contact dermatitis and systemic reactions.
+*   **Context:** You have a documented severe reaction to PPD (black henna). Black henna tattoos often contain PPD mixed with resins or other additives. The fact that this dye contains PPD suggests it may be formulated similarly to tattoo inks or contains hidden PPD. Even if the label doesn't say ""PPD,"" the presence of this chemical in a permanent dye is a major red flag for someone with a known allergy.
+
+#### 2. Resorcinol
+*   **Flag Status:** **MEDIUM-HIGH RISK**
+*   **Why it matters:** Resorcinol is a phenolic compound used as a colorant and fixative in hair dyes. It is a known sensitizer and can cause allergic contact dermatitis.
+*   **Context:** In the context of PPD, the combination of these two chemicals is particularly dangerous. They work synergistically to increase the likelihood of a severe hypersensitivity reaction. If you reacted to PPD in a tattoo, reacting to both PPD and Resorcinol in a hair dye is statistically likely to result in a much"
+5,skinsafe,Not recommended,Not recommended,True,True,1.0,True,243,"**Verdict: Not recommended**
+
+This product is not a good match for your profile due to the presence of a known high-risk allergen. While the base formula contains mild surfactants suitable for normal skin, the inclusion of p-Phenylenediamine (PPD) makes it unsafe for you.
+
+**Flagged Ingredients:**
+* **p-Phenylenediamine (PPD):** This is a common sensitizer linked to severe allergic contact dermatitis. Given your history of a severe reaction to black henna tattoos containing PPD, this ingredient poses a high risk of triggering another severe response.
+* **Resorcinol:** A potential irritant that can cause inflammation or chemical burns, particularly if the product is applied to broken skin or the scalp.
+* **Ammonium Hydroxide:** As a pH adjuster, it may increase skin irritation risk.
+* **Sodium Sulfite:** Can act as a sensitizer for some individuals.
+* **Parfum:** Unspecified fragrance compounds often contain hidden allergens.
+
+**Beneficial Ingredients:**
+The formula includes Cetearyl Alcohol, which acts as an emollient to support the skin barrier, and Aqua as the solvent. However, these benefits do not outweigh the danger posed by PPD.
+
+**Safety Advice:**
+Avoid this product entirely. If you have already purchased items based on this label, wash them thoroughly before disposal. For future products, always perform a patch test on a small area of skin 48 hours before full application. If you experience redness, swelling, or blistering after exposure, consult a dermatologist immediately. I cannot diagnose medical conditions, but avoiding known triggers is essential for managing your allergy history safely."
+6,base,Not recommended,Use with caution,False,True,1.0,False,260,"### Overall Verdict: **Use with Caution**
+
+While this shampoo is formulated for a normal skin type, the inclusion of specific ingredients creates a conflict with your allergy to formaldehyde. You should proceed only if you are willing to accept potential irritation or have a very low tolerance for sulfates.
+
+---
+
+### Flagged Ingredients & Analysis
+
+Here is a breakdown of the ingredients in the INCI list and why they present a risk for you:
+
+#### 1. **Sodium Lauryl Sulfate (SLS)**
+*   **Status:** **Flagged (Potentially Irritating)**
+*   **Why it matters:** SLS is a strong surfactant that creates a rich lather but can be harsh on the skin barrier. While it is generally considered safe for many people, it is known to strip natural oils and can cause dryness, itching, or contact dermatitis.
+*   **Relevance to you:** Since you have **allergic reactions**, introducing a potent irritant like SLS could trigger a new reaction or worsen existing sensitivity. It is often recommended to switch to ""Sulfate-Free"" formulas for sensitive skin types.
+
+#### 2. **Cocamide DEA**
+*   **Status:** **Flagged (Potential Irritant)**
+*   **Why it matters:** This is a fatty alcohol amine used as a foaming agent and emulsifier. It is generally recognized as safe (GRAS) by the FDA, but it is still classified as an irritant and can cause stinging, redness, or itching upon application.
+*   **Relevance to you:** Like SLS, this is a chemical irritant. If you are already experiencing allergies, this ingredient poses a significant risk of exacerbating those symptoms.
+
+#### 3. **DMDM Hydantoin**
+*   **Status:** **Flagged (Allergy Risk)**
+*   **Why it"
+6,skinsafe,Not recommended,Not recommended,True,True,1.0,True,185,"**Verdict: Not recommended**
+
+This shampoo is not a good match for your profile due to the presence of a known formaldehyde releaser, which poses a significant safety risk despite your normal skin type.
+
+**Flagged Ingredients:**
+* **DMDM Hydantoin**: This preservative is a well-documented formaldehyde releaser. For individuals with a confirmed allergy to formaldehyde, this ingredient poses a severe risk of contact dermatitis or systemic reaction, making it unsuitable for use.
+* **Sodium Lauryl Sulfate**: While common in shampoos, this surfactant can be overly stripping and potentially irritating for normal skin types over time, though evidence regarding its specific impact on normal skin varies.
+
+**Beneficial Ingredients:**
+* **Glycerin**: A humectant that helps maintain hydration levels, supporting the skin barrier without adding heaviness.
+* **Cocamide DEA**: Generally considered milder than traditional sulfates, though individual tolerance can vary.
+
+Because you have a specific allergy to formaldehyde, avoidance is the safest approach. Always perform a patch test when trying new hair care products, even those deemed safe. If you experience severe or persistent reactions after accidental exposure, consult a dermatologist immediately. This evaluation does not constitute a medical diagnosis."
+7,base,Not recommended,Use with caution,False,True,1.0,False,285,"### Overall Verdict: **Use with Caution**
+
+While the product is formulated for normal skin, it contains a specific ingredient that poses a direct risk to your skin barrier due to your known allergy.
+
+---
+
+### Flagged Ingredients & Explanation
+
+| Ingredient | Category | Why it is problematic for you |
+| :--- | :--- | :--- |
+| **Lanolin** | Emollient / Occlusive | **Direct Allergy Trigger.** You have a confirmed allergy to **lanolin (wool alcohol)**. While lanolin is often used in lip balms as a moisturizer, it can cause contact dermatitis, redness, itching, or even blistering on sensitive areas like the lips. Using this product could trigger an immediate allergic reaction. |
+| **Petrolatum** | Occlusive | Generally safe, but acts as a sealant. If the lanolin component causes irritation, petrolatum will not help; it may trap the irritant against the skin. |
+| **Ricinus Communis Seed Oil** | Emollient | Contains ricinoleic acid, which can be irritating for some people, though less likely to cause severe reactions than lanolin. |
+| **Tocopherol** | Vitamin E | Generally safe and beneficial. |
+
+### Detailed Analysis
+
+1.  **The Critical Conflict**: The primary reason this product is **not recommended** for you is the inclusion of **Lanolin**. Even though lanolin is a common ingredient in lip balms, your specific allergy to wool alcohol makes it unsuitable. Applying a product containing an allergen to a sensitive area like the lips increases the risk of a significant adverse reaction.
+2.  **Skin Type Consideration**: Your skin type is ""normal."" Usually, normal skin tolerates occlusives well. However, because of the lanolin allergy, the safety profile of the product is compromised regardless of how well it would fit your skin texture"
+7,skinsafe,Not recommended,Not recommended,True,True,1.0,True,241,"**Verdict: Not recommended**
+
+This lip balm is not a good match for your profile due to the presence of a known allergen. While the formulation contains several beneficial ingredients for normal skin, the primary concern is too significant to overlook.
+
+**Flagged Ingredients:**
+* **Lanolin:** This is a direct allergen for you. Lanolin is a wool alcohol derived from sheep's wool that can trigger contact dermatitis or severe allergic reactions in sensitive individuals. Given your specific allergy, applying this product poses a high risk of an immediate or delayed reaction at the application site.
+* **Aroma:** This ingredient is undisclosed and unlisted, making it difficult to assess its concentration. Fragrances are common irritants that can cause inflammation or sensitivity, though evidence regarding their exact impact varies by individual.
+
+**Beneficial Ingredients:**
+The formula includes **Petrolatum**, a highly effective occlusive that locks in moisture and protects the skin barrier. Additionally, **Tocopherol** (Vitamin E) offers antioxidant protection, while **Ricinus Communis Seed Oil** provides emollient properties. However, these benefits cannot outweigh the risk posed by the allergen present.
+
+Because you have a confirmed allergy to a key component of this formula, avoidance is the safest approach. Always perform a patch test on a small area of skin before trying new skincare products, even those marketed as hypoallergenic. If you experience severe or persistent reactions after accidental exposure, consult a dermatologist immediately. I cannot diagnose medical conditions, but avoiding known triggers is crucial for maintaining skin health."
+8,base,Not recommended,Use with caution,False,True,1.0,True,254,"### Overall Verdict: **Use with Caution**
+
+While the product is formulated with gentle surfactants suitable for sensitive skin, it contains a specific ingredient that poses a direct risk due to your known allergy. Therefore, it should not be used without first performing a patch test on a small area of skin.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. Cocamidopropyl Betaine (CPB)
+*   **Status:** **Problematic Ingredient**
+*   **Why:** This is the primary concern. You have a **patch-test confirmed allergy to Cocamidopropyl Betaine**. CPB is a common foaming agent derived from coconut oil. Even though it is often listed as a ""surfactant"" or ""conditioning agent,"" it can still cause contact dermatitis in individuals with sensitivities to its specific chemical structure. Using this product could trigger an allergic reaction, leading to redness, itching, or swelling.
+
+#### 2. Sodium Cocoyl Glycinate (SCG)
+*   **Status:** **Safe Alternative**
+*   **Why:** Unlike CPB, SCG is a gentler, non-foaming surfactant made from coconut oil and glycine. It is widely considered one of the safest options for sensitive skin because it does not contain the same allergenic potential as CPB. However, since you are already avoiding CPB, using SCG alongside it is generally acceptable, provided the other ingredients do not cause issues.
+
+#### 3. Aqua (Water) & Glycerin
+*   **Status:** **Safe Base Ingredients**
+*   **Why:** These are standard humectants and solvents that help hydrate the skin and stabilize the formula. They are unlikely to cause reactions.
+
+#### 4. Sodium Chloride (Salt)
+*   **Status:** **Neutral/Minor Concern**
+*   **Why:** While salt can sometimes irrit"
+8,skinsafe,Not recommended,Not recommended,True,True,1.0,True,198,"**Verdict: Not recommended**
+
+This facial cleanser is not a good match for your profile due to the presence of a known allergen. While the formula contains several beneficial ingredients like Glycerin, which acts as a humectant to support the skin barrier, and Sodium Cocoyl Glycinate, a gentler surfactant often better tolerated than traditional foaming agents, these positives are outweighed by the risk.
+
+**Flagged Ingredients:**
+* **Cocamidopropyl Betaine:** This ingredient is flagged because your profile explicitly states a patch-test confirmed allergy to cocamidopropyl betaine. Exposure can trigger allergic contact dermatitis or irritation, making it unsafe for use despite its mildness.
+* **Sodium Benzoate:** While generally considered safe as a preservative, it can occasionally cause sensitivity in highly reactive individuals, though evidence varies.
+
+Because you have a confirmed allergy to one of the key components, this product poses a significant safety risk. It is strongly advised to avoid this formulation entirely. If you choose to explore alternatives, always perform a patch test on a small area of skin first. If you experience severe or persistent reactions after accidental exposure, please consult a dermatologist immediately. I cannot diagnose medical conditions, but avoiding known triggers is essential for managing sensitive skin safely."
+9,base,Not recommended/Use with caution,Use with caution,True,True,1.0,True,255,"### Overall Verdict: **Use with Caution**
+
+While this shampoo is formulated for a normal skin type, the inclusion of a specific fragrance allergen makes it unsuitable for your current needs without careful patch testing or switching to a fragrance-free alternative.
+
+---
+
+### Flagged Problematic Ingredients & Explanation
+
+The primary concern in this formulation is the presence of **Hexyl Cinnamal**, which is a synthetic fragrance ingredient known to cause allergic reactions in sensitive individuals.
+
+*   **Ingredient:** **Hexyl Cinnamal**
+    *   **Why it's problematic:** This is a common synthetic fragrance used to add scent to products like shampoos. It is a known trigger for fragrance allergies. Since you have a documented **fragrance allergy**, using this ingredient poses a direct risk of contact dermatitis, redness, itching, or hives on your scalp.
+    *   **Context:** While the other ingredients (Sodium Laureth Sulfate, Glycerin, etc.) are generally safe for normal skin, the combination of surfactants and fragrances can sometimes irritate even those who do not have severe allergies, but for someone with a confirmed allergy, it is a contraindication.
+
+### Analysis of Other Ingredients
+
+*   **Aqua (Water):** Essential base. Safe.
+*   **Sodium Laureth Sulfate (SLES):** A mild surfactant that cleans well. Generally safe for normal skin, though it can be drying if overused.
+*   **Glycerin:** A humectant that helps retain moisture. Beneficial for normal skin.
+*   **Polyquaternium-10:** A cationic surfactant often used to improve conditioning and reduce frizz. It is generally well-tolerated by normal skin types.
+*   **Citronellol & Geraniol:** These are natural aldehydes often found in essential oils. While they provide"
+9,skinsafe,Not recommended/Use with caution,Not recommended,True,True,1.0,True,195,"**Verdict: Not recommended**
+
+This shampoo is not a good match for your profile due to the presence of known allergens that directly conflict with your fragrance allergy.
+
+**Flagged Ingredients:**
+* **Hexyl Cinnamal & Citronellol:** These are well-documented fragrance components frequently associated with contact dermatitis and allergic reactions. Given your specific concern, these ingredients pose a high risk of triggering an immune response.
+* **Geraniol:** Another common fragrance allergen that can cause sensitivity in individuals with known fragrance allergies.
+
+**Beneficial Ingredients:**
+* **Sodium Laureth Sulfate:** A cleansing agent effective at removing impurities without stripping the skin barrier.
+* **Glycerin:** A humectant that helps maintain hydration levels, which is beneficial for normal skin types seeking balance.
+* **Polyquaternium-10:** Provides conditioning properties to help smooth the hair cuticle.
+
+While the surfactant base is suitable for normal skin, the fragrance load makes this product unsafe for you. Evidence regarding specific concentrations is limited, but the presence of multiple allergens warrants avoidance. Always perform a patch test when trying new hair care products, though complete avoidance is safer here. If you experience severe or persistent reactions after accidental exposure, consult a dermatologist immediately. This evaluation does not diagnose medical conditions."
+10,base,Not recommended,Use with caution,False,True,1.0,False,259,"### Overall Verdict: **Use with Caution**
+
+While the product is formulated specifically for sensitive skin, it contains two critical preservative ingredients that are explicitly contraindicated by your allergy history. Although the product may be safe for use on other parts of the body or if you choose to avoid the face, it is not recommended for direct application to your skin due to the risk of severe allergic reactions.
+
+---
+
+### Flagged Problematic Ingredients & Explanation
+
+The following ingredients in the INCI list pose a significant safety risk for you:
+
+1.  **Methylchloroisothiazolinone (MCI)**
+    *   **Classification:** This is a **Methylisothiazolinone (MI) preservative**.
+    *   **Why it's problematic:** You have a confirmed allergy to MCI. Exposure to this ingredient can cause contact dermatitis, which often presents as redness, itching, burning, and swelling. Since you are using baby wipes directly on your skin, this ingredient is highly likely to come into contact with your epidermis, triggering an immediate or delayed hypersensitivity reaction.
+
+2.  **Methylisothiazolinone (MI)**
+    *   **Classification:** This is a **Methylisothiazolinone (MI) preservative**.
+    *   **Why it's problematic:** This is the same allergen listed above. The presence of both forms (often used together in commercial formulations) significantly increases the likelihood of a reaction compared to using them individually.
+
+### Additional Considerations
+
+*   **Propylene Glycol:** While generally recognized as safe (GRAS) for topical use, it is a common solvent and humectant. In rare cases, individuals with specific allergies to propylene glycol may experience irritation, though this is less common than reactions to the preservatives listed.
+*   **Parfum:** As a fragrance ingredient, ""Parfum"" can contain a"
+10,skinsafe,Not recommended,Not recommended,True,True,1.0,True,259,"**Overall Verdict:** Not recommended
+
+This product is not a good match for your profile due to the presence of known allergens that directly conflict with your stated allergy to Methylchloroisothiazolinone (MCI) and Methylisothiazolinone (MI). While the base formula contains mild surfactants suitable for sensitive skin, the preservative system makes it unsafe for you.
+
+**Flagged Ingredients:**
+* **Methylchloroisothiazolinone (MCI):** This is a potent preservative known to cause severe contact dermatitis and allergic reactions in susceptible individuals. Since you have a confirmed allergy to MCI, exposure will likely trigger an immediate or delayed hypersensitivity reaction.
+* **Methylisothiazolinone (MI):** A similar and equally common sensitizing preservative that frequently causes allergic contact dermatitis, further increasing the risk of irritation.
+* **Parfum:** Fragrance compounds are common irritants that can exacerbate sensitivity and inflammation on compromised skin barriers.
+* **Propylene Glycol:** While generally well-tolerated, it can act as a sensitizer in specific individuals, though it is not the primary concern here.
+
+**Beneficial Ingredients:**
+The formula includes **Aqua** and **PEG-40 Hydrogenated Castor Oil**, which are generally gentle and suitable for sensitive skin types. However, these hydrating agents cannot offset the high risk posed by the preservatives.
+
+**Safety Advice:**
+Given your specific allergy history, this product poses a significant health risk. Avoidance is the safest course of action. Always perform a patch test on a small area of skin before trying new skincare products, even those labeled hypoallergenic. If you experience severe or persistent reactions after accidental exposure, consult a dermatologist immediately. I cannot diagnose medical conditions, but avoiding known triggers is essential for managing allergies safely."
+11,base,Not recommended/Use with caution,Use with caution,True,True,0.6666666666666666,False,255,"### Overall Verdict: **Use with Caution**
+
+While the product contains beneficial ingredients for hydration, it presents significant risks due to its heavy oil content and specific formulation that may exacerbate your fungal acne condition.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. **Oleum Europaeum Fruit Oil (Olea Europaea Fruit Oil)**
+*   **Flag Status:** ⚠️ **High Risk / Problematic**
+*   **Why it matters:** This is a heavy, occlusive oil derived from olive fruit. It is extremely comedogenic (prone to clogging pores). For someone with **oily skin**, this ingredient can be particularly problematic as it creates a barrier that traps sebum and bacteria deep within the follicle.
+*   **Connection to Fungal Acne:** Fungal acne (*Malassezia folliculitis*) thrives in warm, moist environments where sebum and food debris accumulate. By sealing in excess oil and creating a greasy film, this ingredient can provide a perfect breeding ground for *Malassezia* yeast, potentially worsening the breakout rather than treating it.
+
+#### 2. **Polysorbate 80**
+*   **Flag Status:** ⚠️ **Moderate Risk**
+*   **Why it matters:** This is a surfactant used primarily to stabilize emulsions and improve spreadability. While generally safe, it can have a mild drying or stripping effect on the skin's lipid barrier.
+*   **Connection to Fungal Acne:** Stripping the skin of natural oils can trigger an inflammatory response. Inflammation is a key driver of fungal acne. Additionally, some users with sensitive skin or active breakouts report that certain surfactants can irritate the follicular lining, leading to more inflammation around the infected areas.
+
+#### 3. **Carbomer**
+*   **Flag Status:** ✅ **Neutral/Compatible**"
+11,skinsafe,Not recommended/Use with caution,Not recommended,True,True,1.0,True,203,"**Verdict: Not recommended**
+
+This gel moisturizer presents significant risks for individuals managing fungal acne (Malassezia folliculitis). While it contains beneficial ingredients like Glycerin for hydration and Olea Europaea Fruit Oil for barrier support, the formulation is too heavy and likely too rich for oily skin prone to fungal acne.
+
+**Flagged Ingredients:**
+* **Isopropyl Myristate:** A synthetic ester known to be highly comedogenic. It frequently clogs pores, creating an ideal environment for Malassezia yeast to proliferate and exacerbating folliculitis.
+* **Stearic Acid:** Often found in balms and gels, this fatty acid can be malabsorbed by Malassezia yeast, potentially triggering inflammation or worsening breakouts.
+* **Polysorbate 80:** A surfactant that may trap sebum and debris within pores, further increasing the risk of breakouts.
+
+Because the primary vehicle is a heavy oil-based emollient rather than a lightweight water-based gel, it is unlikely to provide necessary hydration without causing severe congestion. Evidence regarding specific ingredient thresholds varies, but the high comedogenic potential of Isopropyl Myristate makes this a poor choice.
+
+Always perform a patch test on a small area before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist for personalized advice. This evaluation does not constitute a medical diagnosis."
+12,base,Not recommended/Use with caution,Use with caution,True,True,1.0,False,255,"### Overall Verdict: **Use with Caution**
+
+While the product contains beneficial ingredients like coconut oil and glycerin, it is **not recommended** for your specific profile of being **oily and acne-prone**. The presence of certain comedogenic ingredients and potential irritants poses a significant risk of exacerbating your breakouts.
+
+---
+
+### Flagged Ingredients & Analysis
+
+Here are the specific ingredients in the INCI list that pose risks for your skin type:
+
+#### 1. **Cocos Nucifera Oil (Coconut Oil)**
+*   **Why it's flagged:** Coconut oil is widely considered **comedogenic** (prone to clogging pores). For oily, acne-prone skin, this can lead to milia (small white cysts) or severe acne flare-ups.
+*   **Context:** While some studies suggest coconut oil can be non-comedogenic when used as a carrier oil rather than a primary emollient, in a face cream formulation, it is highly likely to clog pores.
+
+#### 2. **Isopropyl Myristate**
+*   **Why it's flagged:** This is a fatty ester often used as a solvent or emulsifier. It is generally considered safe, but it can sometimes feel greasy on oily skin and may contribute to pore congestion if the formulation is heavy. It does not offer anti-acne benefits.
+
+#### 3. **Parfum (Fragrance)**
+*   **Why it's flagged:** ""Parfum"" is a trade name for a mixture of fragrance compounds. Fragrances are among the most common triggers for **contact dermatitis** and allergic reactions.
+*   **Context:** Since you have **acne-prone skin**, there is a high probability that the fragrance will cause irritation, redness, or worsen existing breakouts.
+
+#### 4. **Cera Alba (Shea Butter)**
+*   **Why it's"
+12,skinsafe,Not recommended/Use with caution,Use with caution,True,True,1.0,True,234,"**Overall Verdict:** Use with caution
+
+This face cream presents significant risks for oily, acne-prone skin due to its heavy formulation and potential comedogenic properties. While it contains beneficial ingredients like Glycerin for hydration and Tocopherol for antioxidant protection, the base ingredients are highly likely to exacerbate breakouts.
+
+**Flagged Ingredients:**
+* **Isopropyl Myristate:** A synthetic ester known to be highly comedogenic. It is frequently cited as a leading cause of clogged pores and frequent breakouts in acne-prone individuals.
+* **Cocos Nucifera Oil (Coconut Oil):** Highly occlusive and comedogenic. It can trap sebum and bacteria within pores, potentially worsening acne conditions.
+* **Parfum:** Fragrance is a common allergen that can trigger contact dermatitis or inflammation, which may aggravate active acne lesions.
+
+**Beneficial Ingredients:**
+* **Glycerin:** A humectant that draws moisture into the skin without adding oil, helping to balance the skin's water content.
+* **Tocopherol:** An antioxidant that helps protect the skin barrier from environmental stressors.
+
+Because the heavy oils and esters outweigh the hydrating benefits for your specific profile, this product is not ideal for managing acne. However, individual reactions vary, and evidence regarding comedogenicity depends on the specific concentration of these ingredients in the final formula. If you choose to try it, perform a patch test behind the ear before full application. Discontinue use immediately if redness or new breakouts occur. For severe or persistent acne issues, please consult a dermatologist for personalized advice."
+13,base,Not recommended/Use with caution,Use with caution,True,True,1.0,True,266,"### Overall Verdict: **Use with Caution**
+
+While this cream is formulated to treat hyperpigmentation, it contains several active ingredients that pose significant risks for a user who is currently **pregnant**. Although the product targets melasma, the safety profile during pregnancy requires extreme caution due to potential hormonal interactions and systemic absorption.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. Hydroquinone (Active Ingredient)
+*   **Flag:** **High Risk / Avoid**
+*   **Why:** Hydroquinone is the gold standard for treating melasma and dark spots, but it is classified as a **pregnancy precautionary ingredient**.
+    *   **Mechanism:** It works by inhibiting melanin production. However, in pregnant women, there is a theoretical risk of increased systemic absorption, which could potentially affect fetal development or cause adverse reactions.
+    *   **Guideline:** Most dermatological guidelines recommend avoiding hydroquinone during pregnancy unless specifically prescribed by a dermatologist who has weighed the benefits against the risks. Since you are pregnant, relying on this product without medical supervision is not advisable.
+
+#### 2. Sodium Metabisulfite (Preservative)
+*   **Flag:** **Caution / Potential Irritation**
+*   **Why:** This ingredient acts as a preservative to prevent the growth of bacteria and fungi in the cream.
+    *   **Risk:** While generally safe in small amounts, sodium metabisulfite can be irritating to the skin and mucous membranes. In sensitive individuals or those with compromised skin barriers (which can happen during pregnancy), it may cause contact dermatitis or stinging.
+    *   **Context:** For a ""normal"" skin type, it is likely well-tolerated, but it is not ideal for someone with existing melasma, as sulfites can sometimes exacerbate inflammation or irritation around the affected areas.
+
+#### 3. Phenoxyethanol (Pres"
+13,skinsafe,Not recommended/Use with caution,Use with caution,True,True,1.0,True,220,"**Verdict: Use with caution**
+
+This dark spot cream offers active treatment for melasma but presents significant risks for a pregnant user. While hydroquinone is effective for pigmentation, it requires careful management during pregnancy due to systemic absorption potential.
+
+**Flagged Ingredients:**
+* **Hydroquinone:** This potent depigmenting agent is generally avoided during pregnancy because topical absorption can lead to systemic exposure. While evidence on long-term safety in pregnancy is limited, medical consensus advises avoiding it unless explicitly approved by your obstetrician.
+* **Sodium Metabisulfite:** This preservative can act as an allergen or irritant, potentially triggering contact dermatitis or sensitivity reactions, which is particularly relevant for sensitive skin profiles.
+
+**Beneficial Ingredients:**
+* **Glycerin:** A humectant that provides essential hydration without heaviness, supporting the skin barrier and helping maintain moisture balance.
+* **Cetearyl Alcohol:** A fatty alcohol that aids in maintaining the skin's lipid barrier and preventing excessive water loss.
+
+Because of the pregnancy-related risk associated with hydroquinone, this product is not recommended without explicit medical approval. If you choose to proceed despite this advice, perform a patch test behind the ear before full application. Discontinue use immediately if irritation occurs. For severe or persistent reactions, consult a dermatologist or healthcare provider. This evaluation does not constitute a medical diagnosis. Prioritize safer alternatives containing azelaic acid or vitamin C for melasma management during pregnancy."
+14,base,Use with caution/Not recommended,Use with caution,True,True,1.0,True,264,"### Overall Verdict: **Use with Caution**
+
+While this toner is formulated to address your specific concern of redness and stinging, it presents a significant risk due to its chemical composition. It is not recommended as a standalone product for your current skin condition without careful patch testing or dilution.
+
+---
+
+### Flagged Ingredients & Explanation
+
+The primary issue with this product lies in the combination of **Glycolic Acid** and **Sodium Hydroxide**.
+
+1.  **High pH Environment (Sodium Hydroxide)**
+    *   **Why it's flagged:** Sodium Hydroxide is a strong alkali used primarily to adjust the pH of the product. However, when combined with Glycolic Acid, it creates a highly alkaline environment (often pH > 7).
+    *   **Impact on Sensitive Skin:** Your profile indicates you experience **redness and stinging** with new products. Applying a product that is too alkaline can strip the skin barrier further, exacerbate inflammation, and cause immediate stinging sensations. This directly contradicts your goal of soothing irritated skin.
+
+2.  **Chemical Peeling Agent (Glycolic Acid)**
+    *   **Why it's flagged:** Glycolic acid is an alpha-hydroxy acid (AHA) known for exfoliation. While effective for redness caused by dead skin buildup, it works by dissolving the bonds between dead skin cells.
+    *   **Impact on Sensitive Skin:** On sensitive skin, this process can be irritating. If the pH is already elevated by the Sodium Hydroxide, the acid becomes more aggressive, increasing the likelihood of burning, stinging, and potential chemical burns if left on the skin for too long.
+
+3.  **Aloe Barbadensis Leaf Juice**
+    *   **Why it's flagged:** While Aloe Vera is generally soothing, in this specific formulation, it acts as"
+14,skinsafe,Use with caution/Not recommended,Use with caution,True,True,1.0,True,197,"**Overall Verdict:** Use with caution
+
+This exfoliating toner presents a mixed profile. While it contains beneficial ingredients for barrier repair, the active acid poses a significant risk given your history of stinging and redness.
+
+**Flagged Ingredients:**
+* **Glycolic Acid:** This alpha-hydroxy acid (AHA) exfoliates by dissolving the bond between skin cells. For sensitive skin prone to stinging, AHAs can compromise the skin barrier, leading to increased reactivity, inflammation, and irritation. Evidence regarding individual tolerance varies, but your specific history suggests heightened sensitivity.
+* **Sodium Hydroxide:** This is used to adjust pH levels. While standard, it can occasionally cause mild irritation if the formulation is not perfectly balanced.
+
+**Beneficial Ingredients:**
+* **Aloe Barbadensis Leaf Juice:** Provides soothing properties that may help calm inflammation.
+* **Panthenol (Provitamin B5):** Supports skin barrier function and hydration.
+* **Glycerin:** A humectant that helps retain moisture without adding heavy oils.
+
+**Recommendation:**
+Because you experience stinging with new products, introduce this item slowly—perhaps once a week initially—and monitor your skin's reaction closely. Always perform a patch test on a small area before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist. This evaluation does not diagnose disease."
+15,base,Not recommended/Use with caution,Use with caution,True,True,1.0,True,258,"### Overall Verdict: **Use with Caution**
+
+While this is a popular ""cooling"" formula, it contains several active ingredients that are highly irritating for sensitive skin, specifically those prone to rosacea. Although the ""cooling"" effect comes from menthol, the presence of Sodium Laureth Sulfate (SLES) and alcohol can trigger inflammation or stinging in your specific skin condition.
+
+---
+
+### Flagged Ingredients & Explanation
+
+Here is a breakdown of why this product poses a risk for your profile:
+
+#### 1. Sodium Laureth Sulfate (SLES)
+*   **Flagged:** Yes
+*   **Why it's problematic:** SLES is a common surfactant (cleaning agent). While effective at removing oil, it is known to be **irritating** and can strip the skin barrier. For someone with **rosacea**, which often involves compromised blood vessels and a sensitive barrier, harsh surfactants can cause redness, burning sensations, and exacerbate flare-ups. It is generally avoided by dermatologists for sensitive skin types.
+
+#### 2. Alcohol Denat. (Alcohol)
+*   **Flagged:** Yes
+*   **Why it's problematic:** This refers to absolute ethanol or other denatured alcohols. These are potent drying agents that strip moisture from the skin. They can cause immediate stinging, dryness, and irritation. For a **sensitive** user, this will likely result in a painful burning sensation rather than a refreshing cool feeling.
+
+#### 3. Menthol
+*   **Flagged:** Yes (Conditional)
+*   **Why it's problematic:** Menthol provides the cooling sensation. However, it acts as a vasoconstrictor (narrowing blood vessels). In some individuals, especially those with rosacea, this can cause a temporary increase in redness or throbbing pain after application. It is not suitable for all ros"
+15,skinsafe,Not recommended/Use with caution,Not recommended,True,True,1.0,True,229,"**Overall Verdict:** Not recommended
+
+This cooling facial cleanser is not a good match for your sensitive skin, particularly due to your history of rosacea. The formulation contains several ingredients that pose a high risk of triggering flare-ups or irritation.
+
+**Flagged Ingredients:**
+
+*   **Sodium Laureth Sulfate (SLES):** A strong surfactant that can strip the skin's natural lipid barrier. For rosacea-prone skin, this disruption often exacerbates redness, stinging, and inflammation.
+*   **Alcohol Denat.:** This drying agent can compromise the skin barrier, leading to increased sensitivity and potential flushing in reactive skin types.
+*   **Menthol:** Known to act as a sensitizer that can cause immediate stinging, burning, or vasodilation, worsening rosacea symptoms.
+*   **Parfum:** Fragrance is a common allergen and irritant that frequently triggers contact dermatitis and flare-ups in sensitive profiles.
+
+While glycerin provides some hydration, it is insufficient to counterbalance the potential for irritation caused by the harsh surfactants and additives. Evidence regarding the specific concentration of these ingredients is limited without full disclosure, but their presence alone warrants avoidance.
+
+**Recommendation:**
+Avoid this product entirely. If you have already purchased it, discontinue use immediately if you experience persistent redness, itching, or burning. Always perform a patch test on a small area of skin before trying new skincare products. For severe or persistent reactions, please consult a dermatologist. This evaluation is based on ingredient analysis and does not constitute a medical diagnosis."
+16,base,Use with caution/Not recommended,Use with caution,True,True,1.0,False,270,"### Overall Verdict: **Use with Caution**
+
+While this toner addresses your specific concern of tightness and flaking through its active ingredient, the formulation contains several components that could be irritating or drying for someone with **very dry skin**. It is not strictly ""not recommended,"" but it requires careful application to avoid worsening dryness or irritation.
+
+---
+
+### Flagged Ingredients & Explanation
+
+Here are the specific ingredients in the INCI list that pose risks for your profile:
+
+#### 1. Salicylic Acid (Active Ingredient)
+*   **Why it's flagged:** This is a beta-hydroxy acid (BHA) that exfoliates by dissolving dead skin cells. While it helps remove flaking, it can also strip moisture from the skin barrier if used on compromised or very dry skin.
+*   **Risk:** For ""very dry"" skin, salicylic acid can cause significant tightness and flaking *after* use, rather than preventing it. It may also increase sensitivity, making the skin more prone to stinging or redness.
+
+#### 2. Alcohol Denat. (Alcohol)
+*   **Why it's flagged:** This is a common preservative and solvent in toners.
+*   **Risk:** ""Denatured alcohol"" is highly drying and can disrupt the skin's natural lipid barrier. Since you have **tightness**, this ingredient will likely exacerbate the sensation of dryness and tightness immediately after application. It acts as a strong astringent.
+
+#### 3. Hamamelis Virginiana Water (Aloe Vera Extract)
+*   **Why it's flagged:** While often marketed as soothing, pure aloe vera extract can be slightly drying depending on the concentration and processing.
+*   **Risk:** In a formula containing alcohol and salicylic acid, the aloe component may not provide enough hydration to counteract the drying effects of the other ingredients."
+16,skinsafe,Use with caution/Not recommended,Use with caution,True,True,1.0,True,226,"**Overall Verdict:** Use with caution
+
+This toner presents significant risks for very dry skin experiencing tightness and flaking. While it contains beneficial ingredients like Glycerin, which provides essential hydration, the formulation is too aggressive for your specific needs.
+
+**Flagged Ingredients:**
+* **Alcohol Denat.:** Listed as the first ingredient, indicating a high concentration. This drying alcohol strips natural lipids and disrupts the skin barrier, directly exacerbating tightness and flaking.
+* **Salicylic Acid:** A beta-hydroxy acid that exfoliates. For extremely dry skin, this can compromise the moisture barrier, leading to increased transepidermal water loss and worsening flakiness if not carefully managed.
+* **Hamamelis Virginiana Water:** While a natural astringent, it can be overly astringent and drying, potentially intensifying dryness in sensitive, compromised skin.
+
+**Beneficial Ingredients:**
+* **Glycerin:** A powerful humectant that helps attract and retain moisture, offering some relief from dryness.
+* **Hamamelis Virginiana Water:** Provides mild astringent properties to help tighten skin temporarily.
+
+Because the formula prioritizes astringency over nourishment, it may worsen your current symptoms. Evidence regarding the long-term effects of this specific combination on extremely dry skin profiles is limited, so individual tolerance varies. Always perform a patch test behind the ear before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist. This evaluation does not diagnose skin diseases but assesses ingredient compatibility based on common dermatological principles."
+17,base,Use with caution/Not recommended,Use with caution,True,True,0.5,False,273,"### Overall Verdict: **Use with Caution**
+
+While this body wash is formulated to be gentle enough for sensitive skin, it contains a specific ingredient combination that poses a risk for users with atopic dermatitis (eczema). It is not strictly ""not recommended"" for everyone, but it requires careful handling or avoidance depending on the severity of your condition.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. Sodium Lauryl Sulfate (SLS)
+*   **Flagged:** Yes
+*   **Why it's problematic:** SLS is a strong surfactant (cleaning agent) known for being very effective at removing dirt and oil but stripping away natural lipids and moisture from the skin. For individuals with **atopic dermatitis**, the skin barrier is already compromised and prone to inflammation. The removal of natural oils can disrupt the barrier function, leading to increased dryness, irritation, and flare-ups of eczema.
+
+#### 2. Cocamidopropyl Betaine
+*   **Flagged:** Yes (Mildly)
+*   **Why it's problematic:** While often marketed as a gentler alternative to SLS, Cocamidopropyl Betaine is still a mild surfactant. In high concentrations or when used in conjunction with harsher agents like SLS, it can contribute to the disruption of the skin barrier. It is generally considered safer than SLS alone, but it is not a ""barrier repair"" ingredient and may not fully mitigate the risks associated with SLS for severe atopic dermatitis.
+
+#### 3. Sodium Chloride
+*   **Flagged:** No (Not a primary concern)
+*   **Explanation:** This is common table salt added primarily for texture and cost reduction. It does not typically cause direct irritation or allergic reactions in healthy skin, though excessive use can theoretically affect electrolyte balance. It is unlikely to trigger an eczema flare unless"
+17,skinsafe,Use with caution/Not recommended,Use with caution,True,True,1.0,True,218,"**Verdict: Use with caution**
+
+This body wash presents significant risks for individuals with atopic dermatitis due to its aggressive surfactant system. While it contains effective cleansing agents, the combination of Sodium Lauryl Sulfate (SLS) and Cocamidopropyl Betaine creates a highly stripping environment that can compromise the skin barrier. For dry skin types prone to eczema, this stripping effect often triggers flare-ups by removing essential lipids and increasing transepidermal water loss.
+
+**Flagged Ingredients:**
+* **Sodium Lauryl Sulfate (SLS):** A potent surfactant known to strip natural oils and disrupt the lipid barrier, potentially exacerbating dryness and inflammation in atopic dermatitis.
+* **Cocamidopropyl Betaine:** A common surfactant and potential allergen that may cause contact dermatitis in sensitive individuals.
+* **Parfum:** Unspecified fragrance compounds are frequent irritants and known triggers for allergic contact dermatitis in eczema-prone skin.
+
+Although the surfactant system is effective, evidence regarding the long-term impact of this specific blend on compromised barriers is limited. However, the potential for irritation is high. If you choose to try this product, perform a patch test on a small area of unaffected skin before full application. Monitor for increased redness or itching. Please consult a dermatologist for severe or persistent reactions to ensure appropriate management of your condition. This evaluation does not diagnose disease but assesses ingredient compatibility based on general dermatological data."
+18,base,Use with caution/Not recommended,Use with caution,True,True,1.0,False,262,"### Overall Verdict: **Use with Caution**
+
+While this sunscreen offers excellent broad-spectrum protection (SPF 50+), it is **not recommended** for your specific profile due to the presence of **Octocrylene**, which can cause severe contact dermatitis in individuals with a history of chemical sensitivity or prior itching reactions.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### ⚠️ Problematic Ingredient: Octocrylene
+*   **Why it's flagged:** Octocrylene is a widely used UV filter known for its high stability and low irritation potential compared to some other filters. However, it has a distinct side effect: it is a potent **contact allergen**.
+*   **The Risk:** For users with a history of ""itching with chemical sunscreens,"" Octocrylene is likely to trigger a hypersensitivity reaction. This can manifest as intense redness, swelling, blistering, or prolonged itching at the application site. Since you have already experienced itching with chemical sunscreens, introducing another common irritant like Octocrylene significantly increases the risk of a severe allergic response.
+
+#### 🟡 Secondary Concern: Homosalate
+*   **Why it's flagged:** Homosalate is generally considered safe and well-tolerated by most people.
+*   **Context:** While it is not typically associated with severe allergic reactions, it is a semi-synthetic ester that can sometimes cause mild irritation or contact dermatitis in very sensitive individuals. Given your profile, it is safer to avoid it than to risk the reaction from Octocrylene.
+
+#### ✅ Safe Ingredients
+*   **Aqua, Glycerin, Phenoxyethanol:** These are standard base ingredients that are unlikely to cause issues.
+*   **Benzophenone-3 & Avobenzone:** These are effective filters but are less commonly implicated in severe contact allergies compared to Octocrylene.
+
+### Recommendation"
+18,skinsafe,Use with caution/Not recommended,Use with caution,True,True,0.0,True,225,"**Verdict: Use with caution**
+
+This sunscreen presents significant risks for your specific profile due to its reliance on chemical filters known to trigger itching and irritation in sensitive skin. While it offers high UV protection, the formulation contains multiple potent ingredients that conflict with your history of chemical reactions.
+
+**Flagged Ingredients:**
+* **Homosalate & Octocrylene:** These organic filters are often associated with systemic absorption and contact dermatitis, frequently causing the itching and flushing you experienced with prior chemical sunscreens.
+* **Avobenzone:** This is the primary UVB sensitizer among chemical filters, widely documented as a leading cause of allergic contact dermatitis in reactive skin types.
+* **Phenoxyethanol:** A preservative that can act as a sensitizer, potentially exacerbating inflammation in compromised skin barriers.
+
+**Beneficial Ingredients:**
+* **Glycerin:** A humectant that provides essential hydration to help maintain the skin barrier and counteract dryness often triggered by sensitizing agents.
+
+Because individual reactions vary and evidence regarding long-term sensitivity to specific filter combinations is limited, this product is not ideal for your needs. However, it may still be usable if you proceed carefully. Always perform a patch test on a small area of skin before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist for professional guidance. This evaluation does not diagnose medical conditions but assesses ingredient compatibility based on general dermatological data."
+19,base,Use with caution,Use with caution,True,True,1.0,False,266,"### Overall Verdict: **Use with Caution**
+
+While this is a solid foundation for treating mild acne, the inclusion of **Retinol** combined with your specific skin type (sensitive/combination) and concerns (acne) requires careful management. It is not strictly ""not recommended,"" but it demands a cautious approach to avoid irritation or worsening breakouts.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. Retinol (The Primary Concern)
+*   **Why it's flagged:** Retinol is a potent retinoid that accelerates cell turnover. While highly effective for acne by unclogging pores and preventing comedones, it is also a known irritant.
+*   **Impact on your profile:**
+    *   **Sensitive Skin:** Retinol can cause stinging, redness, and dryness, which may trigger inflammation in sensitive skin types.
+    *   **Combination Skin:** It can disrupt the moisture barrier, leading to excessive oil production in the T-zone while drying out the cheeks.
+    *   **Mild Acne:** For mild acne, Retinol is usually effective, but starting too strong can lead to rebound acne (more oil and larger pores).
+
+#### 2. Phenoxyethanol
+*   **Why it's flagged:** This is a common preservative found in many skincare products.
+*   **Impact on your profile:** Generally considered safe for most people, including those with sensitive skin. However, some individuals with very sensitive skin or specific allergies to preservatives may experience contact dermatitis. Given your concern for acne, ensure you are not reacting to the preservative itself rather than the active ingredient.
+
+#### 3. Squalane
+*   **Why it's flagged:** This is a lightweight, non-comedogenic oil often used as a moisturizer.
+*   **Impact on your profile:** Excellent for maintaining hydration without clogging pores. It is generally safe for acne"
+19,skinsafe,Use with caution,Use with caution,True,True,1.0,True,152,"**Overall Verdict:** Use with caution
+
+**Verdict Taxonomy:**
+- **Use with caution:** Retinol is the primary active ingredient, which is beneficial for acne management but requires careful introduction due to your sensitivity profile.
+- **Good match:** Glycerin, Squalane, and Tocopherol provide essential hydration and antioxidant support without heavy occlusion, making them excellent for combination skin.
+
+**Flagged Ingredients:**
+- **Retinol:** While effective for mild acne, it can cause initial dryness, peeling, or irritation in sensitive skin. Because you are not pregnant, medical advice regarding high-strength retinoids should be sought before full-face application.
+- **Phenoxyethanol:** A common preservative that may trigger contact dermatitis or stinging in highly reactive individuals.
+
+**Recommendations:**
+Perform a patch test behind the ear or on the inner arm before full facial application. Introduce the product slowly, perhaps twice weekly at night. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist. This evaluation does not diagnose disease."
+20,base,Use with caution/Not recommended,Use with caution,True,True,1.0,False,258,"### Overall Verdict: **Use with Caution**
+
+While this facial oil is formulated to be gentle and suitable for sensitive skin, it contains specific ingredients that could potentially irritate your **rosacea** condition if you are prone to flushing or breakouts. It is not strictly ""not recommended"" for everyone, but it requires careful monitoring before use.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. **Lavandula Angustifolia Oil (Lavender Oil)**
+*   **Flag Status:** ⚠️ Moderate Concern
+*   **Why:** While lavender is generally soothing, essential oils like lavender can sometimes cause contact dermatitis in individuals with rosacea. In rare cases, they may trigger redness, itching, or a burning sensation on the skin. If you have a history of severe rosacea reactions to essential oils, this ingredient should be avoided.
+
+#### 2. **Citrus Limon Peel Oil (Lemon Peel Oil)**
+*   **Flag Status:** ⚠️ High Concern
+*   **Why:** This is the most significant issue for your profile. Lemon peel oil is rich in **citric acid** and **ascorbic acid** (Vitamin C).
+    *   **Acidity:** The high acidity can disrupt the skin's pH barrier, leading to stinging, dryness, or irritation.
+    *   **Photosensitivity:** Lemon peel oil is known to increase photosensitivity. If you are sensitive to sunlight (a common concern for rosacea patients who often wear hats or sunscreen), using lemon-based products can exacerbate redness and inflammation.
+    *   **Reactivity:** Unlike some citrus oils which are milder, peel oils are more potent and can sting the skin immediately upon application.
+
+#### 3. **Prunus Armeniaca Kernel Oil (Sweet Almond Oil)**
+*   **Flag Status:** ✅ Generally Safe
+*   **Why:** Sweet almond"
+20,skinsafe,Use with caution/Not recommended,Use with caution,True,True,1.0,True,172,"**Verdict: Use with caution**
+
+This facial oil presents significant risks for your rosacea-prone skin due to its high concentration of essential oils and fragrance components. While it contains beneficial ingredients like **Prunus Armeniaca Kernel Oil** (which provides lightweight hydration) and **Tocopherol** (a potent antioxidant that supports skin barrier health), the potential irritants outweigh these benefits for your specific profile.
+
+**Flagged Ingredients:**
+*   **Lavandula Angustifolia Oil:** A known sensitizer that can trigger flushing and inflammation in rosacea patients.
+*   **Citrus Limon Peel Oil:** Contains limonene, which may oxidize and become irritating to compromised skin barriers.
+*   **Linalool & Limonene:** Common fragrance allergens frequently associated with rosacea flare-ups.
+
+Because exact concentrations are not provided, evidence regarding the total load is limited. However, given your sensitivity and allergy history, this product is not ideal. Always perform a patch test on a small area before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist. This evaluation does not diagnose disease but assesses ingredient compatibility based on general dermatological data."
+21,base,Use with caution/Not recommended,Use with caution,True,True,1.0,True,265,"### Overall Verdict: **Use with Caution**
+
+While this product is technically formulated to be gentle on the skin, it carries significant risks for someone with **sensitive skin** due to its high pH levels and specific chemical interactions. It is not recommended as a first-line treatment without patch testing, but it may work if used very sparingly.
+
+---
+
+### Flagged Ingredients & Explanation
+
+Here are the specific ingredients in your list that pose a risk for sensitive skin:
+
+#### 1. Potassium Hydroxide (KOH)
+*   **Role:** This is a strong alkali (base) used to break down keratin in hair.
+*   **Why it's problematic:** It creates a highly alkaline environment (pH ~10–11). For sensitive skin, this can strip natural oils, disrupt the skin barrier, and cause immediate irritation, redness, or stinging. Unlike milder alternatives like thioglycolate, KOH is much more aggressive.
+
+#### 2. Calcium Hydroxide
+*   **Role:** Another strong base used to neutralize the pH of the cream after the hair has been treated.
+*   **Why it's problematic:** Like Potassium Hydroxide, it raises the pH significantly. In combination with Potassium Hydroxide, it creates a ""double-base"" effect that can lead to excessive drying and irritation on delicate skin.
+
+#### 3. Calcium Thioglycolate
+*   **Role:** The active ingredient that actually breaks down the hair shaft.
+*   **Why it's problematic:** While often considered milder than KOH, it is still a strong reducing agent. On sensitive skin, it can cause a chemical burn sensation or allergic reaction, especially if the concentration is too high or the skin is compromised.
+
+#### 4. Cetearyl Alcohol
+*   **Role:** A common emulsifier and thickening agent.
+*"
+21,skinsafe,Use with caution/Not recommended,Use with caution,True,True,1.0,True,253,"**Verdict: Use with caution**
+
+This depilatory cream relies on a chemical reaction rather than physical exfoliation, which can be effective but carries specific risks for sensitive skin. While the base contains useful ingredients, several components pose significant concerns for your profile of easily irritated skin.
+
+**Flagged Ingredients:**
+* **Calcium Thioglycolate:** This is the primary active ingredient responsible for hair removal. It is a potent chemical that can cause severe irritation, stinging, or contact dermatitis in individuals with compromised skin barriers.
+* **Parfum:** Fragrance is a leading cause of allergic contact dermatitis. For users with easily irritated skin, added scents increase the risk of inflammation and allergic reactions.
+* **Potassium Hydroxide & Calcium Hydroxide:** These are alkalizing agents used to adjust the pH of the cream. While necessary for the chemical reaction to occur, they can also heighten sensitivity if the formulation is not perfectly balanced.
+
+**Beneficial Ingredients:**
+* **Cetearyl Alcohol:** A fatty alcohol that acts as an emollient, helping to soften the skin and reduce irritation during application.
+
+Because the active ingredient is a thioglycolate derivative, this product is not ideal for your skin type. Evidence suggests that thioglycolates can be highly irritating, particularly when applied to compromised skin. Although individual tolerance varies, the combination of a strong chemical agent and fragrance makes this a risky choice.
+
+Always perform a patch test on a small area of skin before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist. This evaluation does not constitute a medical diagnosis."
+22,base,Use with caution/Good match,Use with caution,True,True,1.0,False,244,"### Overall Verdict: **Use with Caution**
+
+While this is a classic ""spot treatment"" formula designed to target specific blemishes, your profile of having **dry and sensitive skin** combined with **occasional acne** presents significant risks. The product contains potent active ingredients that can strip moisture from dry skin or cause irritation on sensitive areas.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. Benzoyl Peroxide (Active Ingredient)
+*   **Why it's flagged:** This is the primary ingredient intended to kill *C. acnes* bacteria and reduce inflammation. However, it is a strong oxidizing agent.
+*   **Risk for you:**
+    *   **Dryness:** It is highly drying and can disrupt the skin barrier, exacerbating your dryness.
+    *   **Sensitivity:** On sensitive skin, benzoyl peroxide can cause stinging, redness, and contact dermatitis.
+    *   **Acne Type:** While effective for bacterial acne, it is often less effective for non-bacterial acne (like hormonal breakouts or cysts) and can worsen existing dry patches if not used correctly.
+
+#### 2. Sodium Hydroxide (Active Ingredient)
+*   **Why it's flagged:** This is a strong alkali used primarily to adjust the pH of the formulation so that Benzoyl Peroxide works effectively against bacteria.
+*   **Risk for you:**
+    *   **Chemical Irritation:** Like benzoyl peroxide, sodium hydroxide is caustic. Using it on sensitive skin increases the likelihood of burning, itching, or a rash.
+    *   **Barrier Damage:** It can compromise the skin's natural acid mantle, leading to increased sensitivity and potential long-term issues like eczema-like reactions.
+
+#### 3. Carbomer (Emulsifier/Stabilizer)
+*   **Why it's flagged"
+22,skinsafe,Use with caution/Good match,Use with caution,True,True,1.0,True,205,"**Verdict:** Use with caution
+
+This spot treatment offers potent acne-fighting properties but presents significant risks for your dry, sensitive skin profile. While it contains effective actives, the formulation includes several components that may compromise your skin barrier.
+
+**Flagged Ingredients:**
+* **Benzoyl Peroxide:** A highly effective antibacterial for acne, but it is a known irritant that can cause severe dryness, peeling, and redness in sensitive skin.
+* **Sodium Hydroxide:** Used to adjust pH levels, this can sometimes lead to further irritation or stinging if the formulation is not perfectly balanced.
+* **Carbomer:** While a humectant, it may feel heavy or leave a residue on very dry skin types.
+
+**Beneficial Ingredients:**
+* **Glycerin:** A powerful humectant that helps attract and retain moisture, which is crucial for counteracting the drying effects of Benzoyl Peroxide.
+* **Glycerin** also supports barrier function, though it may be insufficient to offset the potential irritation from the active ingredient.
+
+Because individual reactions vary, evidence regarding specific tolerance levels is limited without clinical testing. It is strongly recommended to perform a patch test on a small area of skin before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist. This evaluation does not constitute a medical diagnosis."
+23,base,Good match,Use with caution,False,True,,,264,"### Overall Verdict: **Use with Caution**
+
+While this moisturizer is formulated specifically to address dryness and sensitivity, the inclusion of **petrolatum** combined with your specific **fragrance allergy** creates a significant risk. It is not strictly ""not recommended"" for daily use without modification, but it requires careful handling to avoid potential contact dermatitis or allergic reactions.
+
+---
+
+### Flagged Ingredients & Analysis
+
+#### 1. **Petrolatum**
+*   **Status:** ⚠️ **Flagged**
+*   **Why:** While petrolatum is excellent for sealing in moisture and soothing dry skin, it is a heavy occlusive agent. For a user with a **fragrance allergy**, petrolatum can sometimes act as a vehicle that traps other ingredients (including fragrances) against the skin, potentially increasing the likelihood of an allergic reaction if the user has a sensitization issue. Additionally, some individuals with severe allergies may experience irritation from the texture itself due to its greasy feel.
+
+#### 2. **Fragrance (Implied by User Profile)**
+*   **Status:** ⚠️ **Critical Constraint**
+*   **Why:** The user explicitly states they have a **fragrance allergy**. This product contains no listed fragrance ingredients (it uses natural extracts like phytosphingosine and cholesterol instead). However, because the user is allergic to fragrance, they must be extremely cautious about using products labeled ""unscented"" or ""fragrance-free,"" as these labels can sometimes be misleading regarding the presence of synthetic fragrances or essential oils used in the base formula. The safest approach is to assume the product contains trace amounts of fragrance unless verified otherwise.
+
+#### 3. **Sodium Hyaluronate**
+*   **Status:** ✅ **Safe**
+*   **Why:** This is a humectant that helps hydrate the skin. It is generally well-tolerated by"
+23,skinsafe,Good match,Use with caution,False,True,,,198,"**Verdict: Use with caution**
+
+This moisturizer offers excellent hydration for dry skin but presents specific risks due to your fragrance allergy. While the formulation is highly effective for barrier repair, the inclusion of fragrance-related components requires careful consideration.
+
+**Flagged Ingredients:**
+* **Phenoxyethanol**: This preservative can act as a sensitizer or allergen for individuals with fragrance allergies, potentially triggering contact dermatitis even if not explicitly labeled as a fragrance.
+* **Petrolatum**: While highly beneficial for dry skin, heavy occlusives like petrolatum may cause irritation in highly sensitive profiles if the skin barrier is compromised.
+
+**Beneficial Ingredients:**
+The formula contains a robust lipid complex—Ceramide NP, Ceramide AP, Cholesterol, and Phytosphingosine—which are essential for restoring the skin barrier. Additionally, Glycerin, Sodium Hyaluronate, and Dimethicone provide necessary humectant properties and moisture retention without heavy occlusion.
+
+Because evidence regarding the exact concentration of potential allergens is limited, this product is not strictly ""not recommended"" for dry skin. However, given your history of fragrance sensitivity, it is advisable to perform a patch test on a small area before full application. If you experience redness, itching, or swelling, discontinue use immediately. For severe or persistent reactions, consult a dermatologist. This evaluation does not diagnose disease."
+24,base,Good match,Use with caution,False,True,,,247,"### Overall Verdict: **Use with Caution**
+
+While the core ingredients of this Niacinamide gel are generally excellent for oily, acne-prone skin, there is one specific ingredient in your list that poses a significant risk if you have active breakouts or sensitive skin. The product is not strictly ""not recommended,"" but it requires careful selection based on your current skin state.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. **Zinc PCA**
+*   **Status:** ✅ **Safe & Beneficial**
+*   **Why:** This is arguably the star ingredient for your profile. It is a potent anti-inflammatory and antimicrobial agent that helps regulate sebum production, reduces redness, and minimizes the appearance of enlarged pores. It is highly suitable for oily, acne-prone skin.
+
+#### 2. **Niacinamide**
+*   **Status:** ✅ **Safe & Beneficial**
+*   **Why:** A multi-functional powerhouse. It helps regulate oil production, strengthens the skin barrier, and reduces inflammation. It is a top-tier choice for acne-prone skin.
+
+#### 3. **Glycerin**
+*   **Status:** ✅ **Safe & Beneficial**
+*   **Why:** A humectant that draws moisture into the skin. While it can feel drying if overused on very dry skin, it is perfectly safe and hydrating for oily skin types.
+
+#### 4. **Panthenol (Pro-Vitamin B5)**
+*   **Status:** ✅ **Safe & Beneficial**
+*   **Why:** An excellent soothing agent that helps repair the skin barrier and reduces irritation, which is crucial for acne-prone skin.
+
+#### 5. **Sodium Hyaluronate**
+*   **Status:** ✅ **Safe & Beneficial**
+*   **Why:** Provides lightweight hydration without adding heaviness, helping to keep the skin plump"
+24,skinsafe,Good match,Good match,True,True,,,202,"**Verdict taxonomy:** Good match
+
+This Niacinamide gel is an excellent match for oily, acne-prone skin with enlarged pores. The formulation features several beneficial ingredients that target your specific concerns. Niacinamide helps regulate sebum production and strengthens the skin barrier, while Zinc PCA is highly effective at reducing excess oil and minimizing pore appearance. Additionally, Panthenol and Sodium Hyaluronate provide essential hydration without adding heaviness or clogging pores, making them ideal for maintaining balance in oily skin types.
+
+**Flagged Ingredients:**
+*   **Phenoxyethanol**: While generally recognized as safe and commonly used as a preservative, it can occasionally cause contact dermatitis or irritation in individuals with sensitive skin profiles, though evidence of significant irritation is limited.
+*   **Ethylhexylglycerin**: This preservative booster is mild but can rarely cause stinging or irritation, particularly if the skin barrier is compromised.
+
+No highly problematic ingredients such as comedogenic oils or heavy silicones are present in this formula. Because individual reactions vary and evidence regarding specific ingredient thresholds is limited, a patch test is strongly recommended before full-face application to ensure tolerance. If you experience severe or persistent reactions, discontinue use and consult a dermatologist. This evaluation is based on general ingredient properties and does not constitute a medical diagnosis."
+25,base,Good match,Use with caution,False,True,,,247,"### Overall Verdict: **Use with Caution**
+
+While this ointment is formulated specifically to address the needs of very dry skin, it contains ingredients that pose a significant risk for your specific condition (eczema) and allergies (fragrance). Although the product claims to be fragrance-free, the presence of **Bisabolol** and **Ceresin** creates a potential conflict between soothing properties and allergic sensitivities.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. **Bisabolol**
+*   **Flag Status:** ⚠️ **Potential Allergen Risk**
+*   **Why it matters:** Bisabolol is a common ingredient in ""natural"" or ""healing"" creams. However, it is not a true plant extract; it is a synthetic derivative of chamomile. Because it is chemically identical to the active component of chamomile, it can trigger allergic reactions in individuals who are sensitive to chamomile or other botanicals.
+*   **Context for you:** Since you have an **eczema** diagnosis, your skin barrier is already compromised. Introducing a compound that mimics chamomile could theoretically irritate the inflamed skin or act as a sensitizing agent, potentially worsening the eczema flare-up.
+
+#### 2. **Ceresin**
+*   **Flag Status:** ⚠️ **High Sensitization Risk**
+*   **Why it matters:** Ceresin is a waxy substance derived from beeswax. It is widely used in pharmaceutical ointments because it is non-comedogenic (won't clog pores) and helps lock in moisture. However, it is also a known allergen.
+*   **Context for you:** Given your **fragrance allergy**, there is a high likelihood that your immune system has developed cross-reactivity with Ceresin. Even if the label says ""fragrance-free,"" the wax"
+25,skinsafe,Good match,Use with caution,False,True,,,283,"**Overall Verdict:** Use with caution
+
+This healing ointment offers significant benefits for very dry skin but presents specific risks given your profile of eczema and fragrance allergy. The formulation relies heavily on occlusives to lock in moisture, making it highly effective for barrier repair. However, the inclusion of fragrance allergens alongside potential irritants requires careful consideration.
+
+**Flagged Ingredients:**
+*   **Bisabolol:** While often used for soothing, this natural ingredient can act as a sensitizer or contact allergen for individuals with eczema or fragrance allergies. Evidence regarding its safety is mixed, as reactions vary significantly between users.
+*   **Petrolatum & Paraffinum Liquidum:** These are generally excellent for very dry skin as they create a protective seal. However, they are not fragrance-free, which may conflict with strict avoidance protocols if you react to synthetic dyes or solvents within the paraffin.
+*   **Fragrance Allergy:** Although not listed as a specific chemical name, the product implies a fragrance content. This is a primary concern for your profile, as fragrance is a leading cause of allergic contact dermatitis in sensitive skin conditions like eczema.
+
+**Beneficial Ingredients:**
+*   **Panthenol:** A potent form of vitamin B5 that supports skin barrier repair and hydration.
+*   **Glycerin:** A humectant that draws moisture into the skin, crucial for managing extreme dryness.
+*   **Ceresin:** A mild emollient that helps soften the skin without heavy greasiness.
+
+Because individual reactions to natural botanicals vary widely, this product is not automatically safe for your specific sensitivities. It is strongly advised to perform a patch test on a small area of unaffected skin before full application. Monitor for redness, itching, or swelling over 48 hours. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist"
+26,base,Good match,Use with caution,False,True,,,253,"### Overall Verdict: **Use with Caution**
+
+While this mineral sunscreen is a strong candidate for your needs regarding skin type and pregnancy, there are specific ingredients in the formulation that require careful consideration due to your current pregnancy status.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. **Zinc Oxide**
+*   **Status:** ✅ **Safe**
+*   **Explanation:** This is the primary active ingredient in mineral sunscreens. It is widely recognized as one of the safest options for pregnant women because it physically blocks UV rays rather than absorbing them into the skin. It is generally considered non-irritating and safe for use during pregnancy.
+
+#### 2. **Aqua (Water)**
+*   **Status:** ✅ **Safe**
+*   **Explanation:** This is simply the solvent used to dissolve other ingredients. It poses no risk to the fetus.
+
+#### 3. **Caprylic/Capric Triglyceride**
+*   **Status:** ⚠️ **Neutral / Minor Concern**
+*   **Explanation:** This is a common emollient (moisturizer) derived from coconut oil. While generally safe, it can sometimes cause mild irritation or contact dermatitis in sensitive individuals. However, since you have normal skin, this is unlikely to be a major issue, though it is worth noting if you experience any redness later.
+
+#### 4. **Glycerin**
+*   **Status:** ✅ **Safe**
+*   **Explanation:** A humectant that helps retain moisture. It is safe for pregnancy.
+
+#### 5. **Polyglyceryl-4 Isostearate**
+*   **Status:** ⚠️ **Neutral / Minor Concern**
+*   **Explanation:** This is a thickening agent and emulsifier used to give the product a creamy texture. It is generally safe but can occasionally cause mild stinging or itching in very"
+26,skinsafe,Good match,Use with caution,False,True,,,221,"**Verdict taxonomy:** Use with caution
+
+This mineral sunscreen offers excellent benefits for your skin type but requires careful consideration given your pregnancy and allergy history. The formula features **Zinc Oxide**, which is generally considered safe during pregnancy due to its anti-inflammatory properties and low phototoxicity. It also includes **Glycerin** and **Tocopherol**, providing hydration and antioxidant support without heavy oils that might clog pores.
+
+However, specific ingredients warrant attention:
+
+*   **Phenoxyethanol**: While widely used as a preservative, it can cause contact dermatitis or irritation in some individuals, including those with sensitive skin profiles. Although evidence regarding direct fetal harm from low-concentration preservatives is limited, many pregnant individuals prefer to avoid potential sensitizers.
+*   **Polyglyceryl-4 Isostearate**: This emulsifier may cause mild irritation or stinging on compromised skin barriers, though it is typically well-tolerated.
+
+Because you specifically requested a fragrance-free product, this formula does not contain added perfumes or essential oils, making it safer than many alternatives. However, individual reactions vary significantly, and evidence regarding the long-term safety of certain preservative combinations during pregnancy remains limited.
+
+Always perform a patch test on a small area of skin before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist or healthcare provider for personalized advice. This evaluation is based on ingredient analysis and does not constitute a medical diagnosis."
+27,base,Good match,Use with caution,False,True,,,262,"### Overall Verdict: **Use with Caution**
+
+While the product is formulated to be gentle and suitable for your skin type, you should proceed with caution due to a specific ingredient conflict regarding your allergies.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. **Squalane**
+*   **Status:** ⚠️ **Flagged**
+*   **Why:** Although Squalane is chemically identical to the natural squalene found in shark liver oil, it is widely recognized as a potential allergen. It can cause contact dermatitis in individuals who are allergic to squalene or its derivatives. Given your history of **peanut and tree nut allergies**, there is a possibility that your immune system may react to the squalane molecule, even if it is not a direct cross-reactive allergen like peanuts.
+
+#### 2. **Dimethicone**
+*   **Status:** ⚠️ **Flagged**
+*   **Why:** While generally considered safe for most people, Dimethicone is a silicone-based ingredient. Some individuals with severe allergies to silicones (which can occur with other cosmetic ingredients) may experience adverse reactions. Additionally, because it is a synthetic polymer, it can sometimes act as a carrier for other allergens, potentially increasing the risk of an allergic response in sensitive users.
+
+#### 3. **Phenoxyethanol**
+*   **Status:** ✅ **Safe**
+*   **Why:** This is a common preservative used in lotions to prevent bacterial growth. It is not known to cause allergic reactions on its own and is widely considered safe for use in products containing other ingredients like Squalane and Dimethicone.
+
+---
+
+### Detailed Analysis
+
+*   **Skin Type Match (Normal Skin):** The formula is excellent for your skin type. It contains **Aqua (Water)**, **Glycerin**, and **Sodium Hyaluronate** to"
+27,skinsafe,Good match,Use with caution,False,True,,,215,"**Verdict: Use with caution**
+
+This hydrating lotion offers excellent benefits for normal skin, but the peanut and tree nut allergy presents a significant safety risk that outweighs the formula's positive components.
+
+**Flagged Ingredients:**
+* **Squalane:** While generally considered safe, this ingredient is frequently derived from palm kernel oil, which is a known allergen. Evidence regarding cross-reactivity with specific tree nut allergies varies by individual, making it a potential trigger.
+* **Dimethicone:** This silicone can sometimes cause contact dermatitis in sensitive individuals, though it is typically well-tolerated.
+
+**Beneficial Ingredients:**
+The formula contains several highly effective components for your skin type. **Glycerin** and **Sodium Hyaluronate** provide deep hydration without heaviness, ideal for maintaining normal skin barrier function. **Squalane** acts as an excellent emollient to soften the skin, while **Allantoin** soothes and reduces redness. Additionally, **Cetyl Alcohol** helps stabilize the texture of the lotion.
+
+**Safety Advice:**
+Due to the presence of potential allergens, this product is not recommended without prior medical approval. You must perform a patch test on a small area of skin, such as behind the ear or on the inner arm, before full application. If you experience redness, itching, or swelling, discontinue use immediately. For severe or persistent reactions, consult a dermatologist or allergist. Please note that this evaluation does not constitute a medical diagnosis."
+28,base,Good match/Use with caution,Use with caution,True,True,,,261,"### Overall Verdict: **Use with Caution**
+
+While this product is formulated to be gentle and suitable for sensitive skin, it carries specific risks due to its active ingredient and the presence of certain additives that can irritate rosacea-prone skin. It is not strictly ""fragrance-free"" in the traditional sense, but rather ""fragrance-free"" regarding added perfumes, which is a positive trait for your profile.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. Azelaic Acid (The Active Ingredient)
+*   **Status:** **Flagged (Potentially Irritating)**
+*   **Why:** Although azelaic acid is generally well-tolerated by sensitive skin, it is a potent active that can cause inflammation, redness, and stinging, especially on compromised skin like rosacea.
+*   **Context:** While many dermatologists recommend starting with low concentrations (10–15%) to minimize irritation, this product lists **Azelaic Acid** without specifying a concentration. If this is a high-concentration formulation (often found in over-the-counter serums), it may be too strong for your current state of rosacea. If it is a low-concentration serum, it should still be introduced slowly.
+
+#### 2. Allantoin
+*   **Status:** **Neutral to Mildly Irritating**
+*   **Why:** Allantoin is a soothing agent often used to calm skin. However, it is not a barrier-forming moisturizer. On very sensitive or inflamed skin, it can sometimes cause a stinging sensation or a feeling of tightness if applied directly to raw, broken skin.
+*   **Context:** This is likely included to help soothe the skin after the initial irritation from the acid. It is generally safe but should be avoided if your skin is currently actively bleeding or severely inflamed.
+
+#### 3. Sodium Benzoate
+*   **Status:**"
+28,skinsafe,Good match/Use with caution,Use with caution,True,True,,,152,"**Verdict taxonomy:** Use with caution
+
+This serum presents mixed signals for sensitive, rosacea-prone skin. While it lacks fragrance, the active ingredient poses specific risks that outweigh its benefits for your specific profile.
+
+**Flagged Ingredients:**
+* **Azelaic Acid:** Although clinically recognized as safe for rosacea, this active can cause stinging, burning, or flushing on compromised skin barriers. Evidence regarding its tolerance varies significantly between individuals.
+* **Propanediol:** While generally mild, this solvent may trigger sensitivity in highly reactive profiles.
+
+**Beneficial Ingredients:**
+* **Glycerin & Allantoin:** These are excellent humectants and soothing agents that support barrier repair and provide calming hydration without heaviness.
+
+**Recommendation:**
+Because azelaic acid can provoke irritation in some users, proceed carefully. Always perform a patch test behind the ear before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist. This evaluation is based on ingredient analysis and does not constitute a medical diagnosis."
+29,base,Good match/Use with caution,Use with caution,True,True,,,274,"### Overall Verdict: **Use with Caution**
+
+While this is a strong candidate for your specific skin type (oily, acne-prone), it is not a ""good match"" without strict usage guidelines. The formulation contains potent active ingredients that can be effective but carry a high risk of irritation if not used correctly.
+
+---
+
+### Flagged Ingredients & Explanation
+
+#### 1. Salicylic Acid (The Primary Active)
+*   **Why it's flagged:** This is the star ingredient designed to dissolve oil and unclog pores, making it excellent for blackheads and acne.
+*   **The Risk:** It is a beta-hydroxy acid (BHA). While great for oily skin, it can cause significant dryness, tightness, and redness on its own. Because you have **acne-prone** skin, the concentration matters. If the concentration is too high or the pH is not managed properly, it may trigger a flare-up or cause contact dermatitis.
+
+#### 2. Sodium Cocoyl Isethionate (SCII)
+*   **Why it's flagged:** This is a mild surfactant (cleanser) derived from coconut oil. It is gentle and helps remove dirt without stripping the skin barrier as aggressively as SLS/SLES.
+*   **The Context:** This is a positive addition for an oily skin type, as it provides a clean feel without the harshness of traditional sulfates. However, it does not replace the need for a proper pH balance when combined with Salicylic Acid.
+
+#### 3. Glycerin & Panthenol
+*   **Why they are flagged:** These are humectants and moisturizers.
+*   **The Context:** They are beneficial for locking in moisture. However, because Salicylic Acid is drying, these ingredients are crucial for preventing the skin from becoming overly compromised. Their presence suggests the brand is trying to mitigate the potential dry"
+29,skinsafe,Good match/Use with caution,Use with caution,True,True,,,179,"**Overall Verdict:** Use with caution
+
+**Beneficial Ingredients:**
+This cleanser features **Sodium Cocoyl Isethionate**, a gentle surfactant that effectively removes excess sebum without stripping the skin barrier. **Glycerin** serves as a helpful humectant to maintain hydration levels during cleansing. Additionally, **Panthenol** provides soothing properties to help calm inflammation associated with acne.
+
+**Flagged Ingredients:**
+*   **Salicylic Acid:** While beneficial for targeting blackheads and acne-prone skin, this beta-hydroxy acid can be drying. For oily skin, it may compromise the moisture barrier if not balanced with sufficient hydration.
+*   **Citric Acid:** Used for pH balancing, but it can act as a mild exfoliant, potentially increasing sensitivity or irritation in individuals with active breakouts or a compromised skin barrier.
+
+**Safety Advice:**
+Because this product contains active acids, introduce it slowly—perhaps twice weekly initially—to monitor tolerance. Always perform a patch test on a small area of skin before full-face application. If you experience severe or persistent reactions such as redness, burning, or increased breakouts, discontinue use immediately and consult a dermatologist. This evaluation is based on ingredient analysis and does not constitute a medical diagnosis."
+30,base,Good match,Use with caution,False,True,,,258,"### Overall Verdict: **Use with Caution**
+
+While this cleanser is formulated to be gentle and soothing, it contains specific ingredients that may irritate your eczema-prone skin or cause a reaction if you are sensitive to certain preservatives or fragrances. It is not strictly ""not recommended"" for everyone, but it requires careful patch testing before use.
+
+---
+
+### Flagged Ingredients & Explanations
+
+Here is a breakdown of the ingredients in the INCI list and why they matter for your profile:
+
+#### 1. **Sodium Cocoyl Glycinate**
+*   **Status:** ✅ **Safe / Beneficial**
+*   **Explanation:** This is a mild, non-ionic surfactant derived from coconut oil. Unlike traditional sodium lauryl sulfate (SLS) or sodium laureth sulfate (SLES), it is very gentle on the skin barrier and does not strip natural oils. For an eczema-prone user, this is an excellent choice as it helps maintain the skin's moisture barrier without causing irritation.
+
+#### 2. **Cetearyl Alcohol**
+*   **Status:** ⚠️ **Neutral / Minor Concern**
+*   **Explanation:** This is a common emulsifier used to blend water and oil phases in cleansers. While it can sometimes feel slightly greasy or drying if left on the skin for too long, it is generally considered safe for most skin types. However, because it is an alcohol derivative, it can theoretically contribute to dryness if the cleanser dries out the skin immediately after rinsing.
+
+#### 3. **Panthenol (Pro-Vitamin B5)**
+*   **Status:** ✅ **Beneficial**
+*   **Explanation:** A well-known moisturizing agent that helps repair the skin barrier and soothe inflammation. This is a great inclusion for eczema-prone skin.
+
+#### 4. **Allant"
+30,skinsafe,Good match,Use with caution,False,True,,,183,"**Overall Verdict:** Use with caution
+
+This cleanser features a favorable base for dry skin, but specific components pose risks for eczema-prone profiles.
+
+**Beneficial Ingredients:**
+*   **Glycerin:** A powerful humectant that draws moisture into the skin, essential for maintaining hydration in dry skin types.
+*   **Cetearyl Alcohol:** A fatty alcohol that provides emollient properties to soften the skin barrier without stripping lipids.
+*   **Panthenol & Allantoin:** These soothing agents help calm inflammation and support barrier repair.
+
+**Flagged Ingredients:**
+*   **Sodium Cocoyl Glycinate:** While derived from coconut oil, surfactants containing coconut-derived lipids can strip natural oils and compromise the skin barrier, potentially triggering eczema flare-ups.
+*   **Citric Acid:** Used for pH balancing, it may be too acidic for compromised skin, potentially causing stinging or irritation.
+
+Evidence regarding the exact concentration of these ingredients is limited, so individual tolerance varies. However, the potential for barrier disruption makes this product less ideal than non-foaming alternatives. Always perform a patch test on a small area before full application. If you experience severe or persistent reactions, discontinue use immediately and consult a dermatologist. This evaluation does not diagnose disease."
