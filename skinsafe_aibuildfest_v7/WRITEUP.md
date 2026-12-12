@@ -109,5 +109,5 @@ our own code only downloads the checkpoint, evaluates it and serves the demo.
 - Photo input (read the label from a picture) would make it usable in a store.
 
 ## 9. Team & code
-Team: [names] · Repository: [https://github.com/nkntty/skinsafe-aibuildfest] — `pipeline.py` (API version of the Adaption pipeline),
+Team: [Tatsuya Nakno (@tatsuyanakno), nkntty (@tatsukun20010719)] · Repository: [https://github.com/nkntty/skinsafe-aibuildfest] — `pipeline.py` (API version of the Adaption pipeline),
 `demo_kaggle.ipynb` (load, evaluate, demo), `eval_cases.py` (30-case test set), `eval_results.csv` / `eval_summary.md` / `eval_chart.png` (results).
