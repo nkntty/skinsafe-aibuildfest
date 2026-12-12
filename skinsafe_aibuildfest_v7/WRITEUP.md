@@ -1,7 +1,7 @@
 # SkinSafe: a personal cosmetic-ingredient checker trained with Adaption AutoScientist
 
 **Track:** AI Innovation · **Domain:** Fashion & Beauty · **Model:** Qwen 3.5 2B + LoRA (AutoScientist)
-**Demo video:** [https://www.kaggle.com/code/tatsuyanakno/skinsafe-cosmetic-ingredient-checker-ai-buildfe] · **Code:** [https://github.com/nkntty/skinsafe-aibuildfest]
+**Demo video:** [https://youtu.be/P1eJSIZwl4I] · **Code:** [https://github.com/nkntty/skinsafe-aibuildfest]
 
 ## 1. Problem
 Cosmetic ingredient lists are written in INCI chemical names ("Methylisothiazolinone", "Hexyl Cinnamal",
