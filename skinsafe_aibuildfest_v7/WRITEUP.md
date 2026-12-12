@@ -90,7 +90,7 @@ user: sensitive, acne-prone skin, fragrance allergy.*
 
 ## 6. Demo
 A Gradio app (`demo_kaggle.ipynb`) runs on one Kaggle T4: paste an ingredient list, describe your skin, and compare SkinSafe
-side-by-side with the base model. See the video: **[link]**.
+side-by-side with the base model. See the video: **[https://youtu.be/P1eJSIZwl4I]**.
 
 ## 7. How Adaption was used (summary)
 Invent → automatic domain classification → domain + diversity augmentation → AutoScientist recipe search
